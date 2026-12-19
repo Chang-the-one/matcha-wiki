@@ -6,7 +6,7 @@ source: "https://www.zenergytea.com/blogs/matcha-notes-journals/tagged/rituals"
 seo_title: "Matcha notes Journals  – tagged 'rituals' – ZENERGY TEA™"
 seo_description: ""
 seo_keywords: ""
-generated_at: "2026-12-18T23:24:17Z"
+generated_at: "2026-12-19T22:49:46Z"
 ---
 # Matcha notes Journals
 
